@@ -34,7 +34,7 @@ int main() {
     std::cout << "You may now experiemnt with"
               << "variable values.\n";
     std::cout << "I want to see how many milimeters"
-              << "the sea level will rise after [...] years\n";
+              << " the sea level will rise after [...] years\n";
     std::cin >> years;
     printSeaLevel(years, rate);
 }
